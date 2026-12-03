@@ -97,7 +97,7 @@ npx prisma migration plan --name <change>
 npx prisma db migrate
 ```
 
-Commit the files in `src/prisma/` and the new folder in `migrations/app/` with the code that uses them.
+Commit the files in `src/prisma/` and the whole `migrations/` folder with the code that uses them.
 
 ## Deploying to Sevalla
 
