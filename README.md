@@ -111,6 +111,7 @@ Commit the files in `src/prisma/` and the whole `migrations/` folder with the co
 1. **Create the application**
    - In the sidebar, click **Applications**, then **Create** > **Application**
    - Choose your repository and branch, or click **Public repository** and enter this repository's URL
+   - If your repository isn't listed, connect your Git provider on the **Git connections** page first
    - Choose a **Data center** and keep the **Size** at **H1**
    - Click **Create application** (it isn't deployed yet)
 
